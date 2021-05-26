@@ -5,7 +5,7 @@ Documentation:
 * Vertex & Index Buffers <- Alari DONE
 * Vertex Struct <- Alari DONE
 * Textures <- Taniya
-* Models - Add model loading <- Alari
+* Models - Add model loading <- Alari DONE
 * Camera - multiple cameras? <- Taniya
 * Shaders/ShaderProgram <- Taniya
 
