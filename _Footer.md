@@ -1,13 +1,13 @@
-Things to work on:
+Documentation:
 
-* Input - Taniya will work on adding the bindings
-* Time
-* Vertex & Index Buffers
-* Vertex Struct
-* Textures
-* Models - Add model loading
-* Camera - multiple cameras?
-* Shaders/ShaderProgram
+* Input <- Alari
+* Time <- Taniya
+* Vertex & Index Buffers <- Alari
+* Vertex Struct <- Alari
+* Textures <- Taniya
+* Models - Add model loading <- Alari
+* Camera - multiple cameras? <- Taniya
+* Shaders/ShaderProgram <- Taniya
 
 Look into:
 * Material
