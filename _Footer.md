@@ -2,8 +2,8 @@ Documentation:
 
 * Input <- Alari
 * Time <- Taniya
-* Vertex & Index Buffers <- Alari
-* Vertex Struct <- Alari
+* Vertex & Index Buffers <- Alari DONE
+* Vertex Struct <- Alari DONE
 * Textures <- Taniya
 * Models - Add model loading <- Alari
 * Camera - multiple cameras? <- Taniya
