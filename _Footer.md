@@ -10,6 +10,7 @@ Documentation:
 * Shaders/ShaderProgram <- Taniya
 
 Look into:
+* Logging System
 * Material
 * Renderer
 * Primitives (Plane, Cube, Cylinder, etc)
